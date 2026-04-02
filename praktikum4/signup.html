@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>FINBISKU - Sign Up</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ddd6cc;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 40px;
+            border-radius: 30px;
+            background: linear-gradient(to right, #f6b26b, #ff6a00);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: #eee;
+            width: 350px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: left;
+        }
+
+        .card h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #f2853f;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e66a1f;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .footer a {
+            color: #ff6a00;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        hr {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Selamat Datang Di FINBISKU !</h1>
+    <p class="subtitle">
+        Kelola pemasukan, pengeluaran, dan laporan keuangan usahamu dalam satu platform.
+    </p>
+
+    <div class="card">
+        <h2>Daftar Akun</h2>
+
+        <form action="sambung.php" method="POST">
+            <label>Alamat Email</label>
+            <input type="email" name="email" placeholder="Masukkan alamat email Anda" required>
+
+            <label>Kata Sandi</label>
+            <input type="password" name="password" placeholder="Masukkan kata sandi Anda" required>
+
+            <label>Konfirmasi Kata Sandi</label>
+            <input type="password" name="konfirmasi_password" placeholder="Konfirmasi kata sandi Anda" required>
+
+            <button type="submit">Daftar</button>
+        </form>
+
+        <hr>
+
+        <div class="footer">
+            Sudah punya akun? <a href="loginfinbisku.html">Login di sini</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
